@@ -1,0 +1,57 @@
+mutation CreateMemberApplication(
+  $memberId: String!
+  $fullName: String!
+  $parentName: String!
+  $gender: String!
+  $dateOfBirth: Date!
+  $age: Int
+  $mobile: String!
+  $state: String!
+  $district: String!
+  $lokSabha: String
+  $assembly: String
+  $address: String!
+  $community: String
+  $occupation: String
+  $className: String
+  $wardNumber: String
+  $localBody: String
+  $education: String
+  $aadhaar: String
+  $voterId: String
+  $politicalAffiliation: String
+  $socialWork: String
+  $applicationDate: String
+  $place: String
+  $photoDataUrl: String!
+  $signatureDataUrl: String!
+) @auth(level: PUBLIC, insecureReason: "The public membership application form must accept unauthenticated submissions.") {
+  memberApplication_insert(data: {
+    memberId: $memberId
+    fullName: $fullName
+    parentName: $parentName
+    gender: $gender
+    dateOfBirth: $dateOfBirth
+    age: $age
+    mobile: $mobile
+    state: $state
+    district: $district
+    lokSabha: $lokSabha
+    assembly: $assembly
+    address: $address
+    community: $community
+    occupation: $occupation
+    className: $className
+    wardNumber: $wardNumber
+    localBody: $localBody
+    education: $education
+    aadhaar: $aadhaar
+    voterId: $voterId
+    politicalAffiliation: $politicalAffiliation
+    socialWork: $socialWork
+    applicationDate: $applicationDate
+    place: $place
+    photoDataUrl: $photoDataUrl
+    signatureDataUrl: $signatureDataUrl
+  })
+}

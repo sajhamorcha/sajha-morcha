@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "private": true,
   "dependencies": {
@@ -8,3 +9,15 @@
     "esbuild": "^0.25.0"
   }
 }
+=======
+{
+  "private": true,
+  "dependencies": {
+    "@sajhamorcha/dataconnect": "file:./sajha-morcha-main/assets/dataconnect",
+    "firebase": "^12.11.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
+>>>>>>> 3ebee8f (new website)

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applications | Sajha Morcha Admin</title>
+  <style>
+    :root{--ink:#172033;--muted:#738096;--line:#e7ebf2;--navy:#111827;--blue:#3b82f6;--page:#f4f7fb}
+    *{box-sizing:border-box} body{margin:0;background:var(--page);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+    .shell{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+    aside{background:var(--navy);color:white;padding:24px 18px;position:sticky;top:0;height:100vh}
+    .brand{display:flex;align-items:center;gap:11px;margin-bottom:32px}.brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#60a5fa,#8b5cf6);font-weight:800}.brand small{display:block;color:#9ca3af}
+    nav button{width:100%;border:0;border-radius:10px;background:transparent;color:#cbd5e1;padding:12px 14px;text-align:left;margin:3px 0;cursor:pointer}nav button.active{background:#1f2937;color:white;box-shadow:inset 3px 0 #60a5fa}
+    main{min-width:0;padding:24px 28px 40px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.topbar h1{margin:0;font-size:24px}.topbar p{margin:5px 0 0;color:var(--muted);font-size:13px}
+    .actions{display:flex;gap:8px}.action{border:1px solid var(--line);background:white;border-radius:9px;padding:9px 12px;cursor:pointer}
+    .filters{display:grid;grid-template-columns:1.6fr repeat(3,minmax(130px,.55fr)) auto;gap:8px;margin-bottom:14px}.filters input,.filters select{height:42px;width:100%;border:1px solid var(--line);border-radius:9px;padding:0 11px;background:white}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}.application-card{background:white;border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;transition:.2s;animation:rise .35s ease both}.application-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(23,32,51,.10)}
+    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.card-top{display:flex;gap:12px}.photo-thumb{width:68px;height:68px;border-radius:11px;object-fit:cover;background:#edf2f7}.card-name{margin:2px 0 4px;font-size:16px}.member-id{color:var(--blue);font-size:12px;font-weight:800}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.meta div{font-size:12px}.meta span{display:block;color:var(--muted);font-size:10px;margin-bottom:3px;text-transform:uppercase}.status{display:inline-block;margin-top:12px;border-radius:999px;background:#dcfce7;color:#166534;padding:5px 8px;font-size:11px;font-weight:800}
+    .empty{text-align:center;background:white;border:1px solid var(--line);border-radius:12px;padding:50px;color:var(--muted)}
+    #loginScreen{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:linear-gradient(135deg,#111827,#1e293b);padding:20px}#loginScreen.hidden{display:none}.login-card{width:min(390px,100%);background:white;border-radius:18px;padding:28px}.login-card h2{margin:8px 0 4px}.login-card p{color:var(--muted);font-size:13px}.login-card label{display:block;font-size:12px;font-weight:700;margin:12px 0 6px}.login-card input{width:100%;height:44px;border:1px solid var(--line);border-radius:9px;padding:0 12px}.login-card button{width:100%;height:44px;border:0;border-radius:9px;margin-top:18px;background:var(--blue);color:white;font-weight:800}.login-mark{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#60a5fa,#8b5cf6);color:white;font-weight:800}#loginError{color:#ef4444;font-size:12px;margin-top:10px}
+    .modal-backdrop{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:flex-end;background:rgba(15,23,42,.45);backdrop-filter:blur(4px)}.modal-backdrop.open{display:flex}.detail-panel{width:min(760px,94vw);height:100vh;overflow:auto;background:white;padding:22px;box-shadow:-20px 0 60px rgba(15,23,42,.22);animation:slideIn .25s ease}@keyframes slideIn{from{transform:translateX(100%)}to{transform:none}}.detail-head{display:flex;align-items:flex-start;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}.detail-head h2{margin:0}.close{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:white;cursor:pointer;font-size:18px}.details-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.detail-item{border:1px solid var(--line);border-radius:9px;padding:10px}.detail-item span{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;margin-bottom:4px}.detail-item strong{font-size:13px}.media-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.media-box{border:1px solid var(--line);border-radius:11px;padding:10px}.media-box label{display:block;font-size:12px;font-weight:800;margin-bottom:8px}.media-box img{display:block;width:100%;max-height:360px;object-fit:contain;background:#f8fafc;border-radius:8px;cursor:zoom-in}
+    .lightbox{position:fixed;inset:0;z-index:120;display:none;place-items:center;background:rgba(0,0,0,.92);padding:30px}.lightbox.open{display:grid}.lightbox img{max-width:min(1100px,95vw);max-height:90vh;object-fit:contain}.lightbox button{position:absolute;top:20px;right:20px;width:42px;height:42px;border:0;border-radius:50%;font-size:20px;cursor:pointer}
+    @media(max-width:800px){.shell{grid-template-columns:1fr}aside{display:none}main{padding:16px}.filters{grid-template-columns:1fr 1fr}.filters input:first-child{grid-column:1/-1}.details-grid,.media-grid{grid-template-columns:1fr}.topbar{align-items:flex-start}.topbar p{max-width:200px}}
+  </style>
+</head>
+<body>
+  <div id="loginScreen"><form class="login-card" id="loginForm"><div class="login-mark">SM</div><h2>Admin login</h2><p>Sajha Morcha applications</p><label for="loginId">ID</label><input id="loginId" autocomplete="username" required><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required><button type="submit">Login securely</button><div id="loginError"></div></form></div>
+  <div class="shell">
+    <aside><div class="brand"><div class="brand-mark">SM</div><div><strong>Sajha Morcha</strong><small>Admin Intelligence</small></div></div><nav><button id="dashboardNav">◆ Dashboard</button><button class="active">▦ Applications</button><button id="weeklyNav">◫ Weekly reports</button></nav></aside>
+    <main>
+      <div class="topbar"><div><h1>Applications</h1><p id="applicationCount">Loading applications...</p></div><div class="actions"><button class="action" id="refreshButton">↻ Refresh</button><button class="action" id="logoutButton">Logout</button></div></div>
+      <section class="filters card"><input id="search" type="search" placeholder="Name, member ID, mobile, Aadhaar search..."><select id="stateFilter"><option value="">All states</option></select><select id="districtFilter"><option value="">All districts</option></select><select id="statusFilter"><option value="">All statuses</option></select><button class="action" id="clearFilters">Clear</button></section>
+      <section class="grid" id="applicationGrid"></section>
+      <div class="empty" id="emptyMessage" style="display:none">No applications found</div>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true"><article class="detail-panel"><div class="detail-head"><div><p class="member-id" id="detailMemberId"></p><h2 id="detailName"></h2></div><button class="close" id="closeDetail" aria-label="Close">×</button></div><div class="details-grid" id="detailGrid"></div><div class="media-grid"><div class="media-box"><label>Applicant photo</label><img id="detailPhoto" alt="Applicant photo"></div><div class="media-box"><label>Applicant signature</label><img id="detailSignature" alt="Applicant signature"></div></div></article></div>
+  <div class="lightbox" id="lightbox"><button id="closeLightbox" aria-label="Close">×</button><img id="lightboxImage" alt="Full preview"></div>
+  <script src="./assets/applications-bundle.js?v=202612281640"></script>
+</body>
+</html>

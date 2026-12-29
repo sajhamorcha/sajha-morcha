@@ -1,0 +1,33 @@
+query ListMemberApplications @auth(level: USER, insecureReason: "Only authenticated users may read member applications.") {
+  memberApplications(orderBy: [{ submittedAt: DESC }]) {
+    id
+    memberId
+    fullName
+    parentName
+    gender
+    dateOfBirth
+    age
+    mobile
+    state
+    district
+    lokSabha
+    assembly
+    address
+    community
+    occupation
+    className
+    wardNumber
+    localBody
+    education
+    aadhaar
+    voterId
+    politicalAffiliation
+    socialWork
+    applicationDate
+    place
+    photoDataUrl
+    signatureDataUrl
+    status
+    submittedAt
+  }
+}

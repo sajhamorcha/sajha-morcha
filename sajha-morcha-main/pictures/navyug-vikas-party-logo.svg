@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="220" viewBox="0 0 700 220">
+  <rect width="700" height="220" fill="#fff" rx="18"/>
+  <circle cx="110" cy="110" r="82" fill="#b91c1c"/>
+  <circle cx="110" cy="110" r="68" fill="none" stroke="#fff" stroke-width="7"/>
+  <path d="M78 112c18-22 43-22 64 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="110" cy="80" r="12" fill="#fff"/>
+  <text x="220" y="92" fill="#1f2937" font-family="Arial, sans-serif" font-size="44" font-weight="800">नवयुग विकास</text>
+  <text x="220" y="150" fill="#b91c1c" font-family="Arial, sans-serif" font-size="50" font-weight="900">पार्टी</text>
+</svg>

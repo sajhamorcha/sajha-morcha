@@ -1,0 +1,31 @@
+type MemberApplication @table(name: "member_applications") {
+  id: UUID! @default(expr: "uuidV4()")
+  memberId: String! @unique @col(dataType: "varchar(20)")
+  fullName: String!
+  parentName: String!
+  gender: String!
+  dateOfBirth: Date!
+  age: Int
+  mobile: String! @col(dataType: "varchar(10)")
+  state: String!
+  district: String!
+  lokSabha: String
+  assembly: String
+  address: String!
+  community: String
+  occupation: String
+  className: String
+  wardNumber: String
+  localBody: String
+  education: String
+  aadhaar: String @col(dataType: "varchar(12)")
+  voterId: String @col(dataType: "varchar(10)")
+  politicalAffiliation: String
+  socialWork: String
+  applicationDate: String
+  place: String
+  photoDataUrl: String!
+  signatureDataUrl: String!
+  status: String! @default(value: "submitted")
+  submittedAt: Timestamp! @default(expr: "request.time")
+}

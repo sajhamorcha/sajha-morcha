@@ -1,0 +1,5 @@
+connectorId: "example"
+generate:
+  javascriptSdk:
+    outputDir: "../../sajha-morcha-main/assets/dataconnect"
+    package: "@sajhamorcha/dataconnect"
