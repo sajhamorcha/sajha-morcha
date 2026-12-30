@@ -170,31 +170,31 @@ const canonicalIntents = [
     id: 'GREETING',
     topic: 'greeting',
     patterns: ['hi', 'hello', 'hey', 'namaste', 'नमस्ते', 'नमस्कार', 'राम राम', 'हेलो', 'namaskar', 'salam'],
-    answer: 'नमस्ते 🙏\nमैं साझा मोर्चा के बारे में जानकारी देने के लिए यहाँ हूँ।\nआप साझा मोर्चा, DOST Plus, DNT, साझा उम्मीदवार, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या उम्मीदवार फॉर्म से जुड़ा कोई भी सवाल पूछ सकते हैं।'
+    answer: 'नमस्ते 🙏\nमैं नवयुग विकास पार्टी के बारे में जानकारी देने के लिए यहाँ हूँ।\nआप नवयुग विकास पार्टी, DOST Plus, DNT, संस्थापक सदस्य, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या सदस्य फॉर्म से जुड़ा कोई भी सवाल पूछ सकते हैं।'
   },
   {
-    id: 'SAJHA_MORCHA_GENERAL',
-    topic: 'sajha_morcha',
-    patterns: ['साझा मोर्चा क्या है', 'साझा मोर्चा क्या होता है', 'sajha morcha kya hai', 'sajha morcha kya h', 'sajha morcha kya hota h', 'ये साझा मोर्चा क्या है', 'ये संगठन क्या है', 'इसका काम क्या है', 'sm kya h', 'sajha morcha kya'],
-    answer: 'साझा मोर्चा एक राजनीतिक प्लेटफार्म है, राजनीतिक पार्टी नहीं है।'
+    id: 'NAVYUG_VIKAS_PARTY_GENERAL',
+    topic: 'navyug_vikas_party',
+    patterns: ['नवयुग विकास पार्टी क्या है', 'नवयुग विकास पार्टी क्या होता है', 'navyug vikas party kya hai', 'navyug vikas party kya h', 'navyug vikas party kya hota h', 'ये नवयुग विकास पार्टी क्या है', 'ये संगठन क्या है', 'इसका काम क्या है', 'sm kya h', 'navyug vikas party kya'],
+    answer: 'नवयुग विकास पार्टी एक पंजीकृत राजनीतिक पार्टी है।'
   },
   {
-    id: 'SAJHA_MORCHA_PURPOSE',
-    topic: 'sajha_morcha',
-    patterns: ['साझा मोर्चा का उद्देश्य', 'इसका उद्देश्य', 'मकसद', 'main purpose', 'objective', 'purpose', 'साझा मोर्चा क्यों बनाया', 'उद्देश्य क्या है', 'इसका मकसद क्या है', 'साझा मोर्चा क्यों है'],
-    answer: 'साझा मोर्चा का उद्देश्य युवाओं को संगठित करना, उन्हें चुनाव लड़ने में सहायता करना और साझा प्रयासों से सिस्टम में बदलाव लाना है।'
+    id: 'NAVYUG_VIKAS_PARTY_PURPOSE',
+    topic: 'navyug_vikas_party',
+    patterns: ['नवयुग विकास पार्टी का उद्देश्य', 'इसका उद्देश्य', 'मकसद', 'main purpose', 'objective', 'purpose', 'नवयुग विकास पार्टी क्यों बनाया', 'उद्देश्य क्या है', 'इसका मकसद क्या है', 'नवयुग विकास पार्टी क्यों है'],
+    answer: 'नवयुग विकास पार्टी का उद्देश्य युवाओं को संगठित करना, उन्हें चुनाव लड़ने में सहायता करना और साझा प्रयासों से सिस्टम में बदलाव लाना है।'
   },
   {
-    id: 'SAJHA_MORCHA_FOUNDERS',
-    topic: 'sajha_morcha',
-    patterns: ['साझा मोर्चा किसने बनाया', 'किसके द्वारा बनाया गया', 'who created', 'who made it', 'ये किसने बनाया', 'साझा मोर्चा किसने बनायी', 'kisne banaya', 'ye kisne banaya'],
-    answer: 'दिए गए विवरण के अनुसार राष्ट्रीय पशुपालक संघ और DNT संघर्ष समिति द्वारा साझा मोर्चा का गठन किया गया।'
+    id: 'NAVYUG_VIKAS_PARTY_FOUNDERS',
+    topic: 'navyug_vikas_party',
+    patterns: ['नवयुग विकास पार्टी किसने बनाया', 'किसके द्वारा बनाया गया', 'who created', 'who made it', 'ये किसने बनाया', 'नवयुग विकास पार्टी किसने बनायी', 'kisne banaya', 'ye kisne banaya'],
+    answer: 'दिए गए विवरण के अनुसार राष्ट्रीय पशुपालक संघ और DNT संघर्ष समिति द्वारा नवयुग विकास पार्टी का गठन किया गया।'
   },
   {
-    id: 'SAJHA_MORCHA_PARTY_OR_PLATFORM',
-    topic: 'sajha_morcha',
-    patterns: ['क्या ये पार्टी है', 'party hai kya', 'political party', 'ye party hai', 'क्या साझा मोर्चा political party है', 'ये आंदोलन है या पार्टी', 'party or platform', 'पार्टी और मोर्चे में फर्क', 'क्या ये कोई पार्टी है'],
-    answer: 'नहीं। साझा मोर्चा एक राजनीतिक प्लेटफार्म है, राजनीतिक पार्टी नहीं है।'
+    id: 'NAVYUG_VIKAS_PARTY_PARTY_OR_PLATFORM',
+    topic: 'navyug_vikas_party',
+    patterns: ['क्या ये पार्टी है', 'party hai kya', 'political party', 'ye party hai', 'क्या नवयुग विकास पार्टी political party है', 'ये आंदोलन है या पार्टी', 'party or platform', 'पार्टी और मोर्चे में फर्क', 'क्या ये कोई पार्टी है'],
+    answer: 'हाँ। नवयुग विकास पार्टी एक राजनीतिक पार्टी है।'
   },
   {
     id: 'DOST_PLUS_GENERAL',
@@ -258,69 +258,63 @@ const canonicalIntents = [
   },
   {
     id: 'SHARED_CANDIDATE_GENERAL',
-    topic: 'shared_candidate',
-    patterns: ['साझा उम्मीदवार क्या है', 'साझा candidate क्या है', 'shared candidate kya hai', 'candidate kya hota hai', 'उम्मीदवार कौन होता है', 'साझा उम्मीदवार कौन है', 'साझा उम्मीदवार कौन होता है', 'who can become a candidate', 'candidate kaun ho sakta hai', 'साझा उम्मीदवार कौन बन सकता है'],
-    answer: 'साझा उम्मीदवार वह उम्मीदवार है जिसे साझा मोर्चा के बैनर तले निर्दलीय उम्मीदवार के रूप में चुनाव लड़ाया जाएगा।'
+    topic: 'shared_member',
+    patterns: ['संस्थापक सदस्य क्या है', 'founding member kya hai', 'संस्थापक सदस्य कौन है', 'संस्थापक सदस्य कौन होता है', 'who can become a founding member', 'founding member kaun ho sakta hai', 'संस्थापक सदस्य कौन बन सकता है'],
+    answer: 'संस्थापक सदस्य नवयुग विकास पार्टी के प्रारंभिक निर्माण और संगठन को मजबूत करने में सहभागी सदस्य होता है।'
   },
   {
     id: 'SHARED_CANDIDATE_ELIGIBILITY',
-    topic: 'shared_candidate',
-    patterns: ['साझा उम्मीदवार कौन बन सकता है', 'candidate kaun ban sakta hai', 'उम्मीदवार बनने के लिए क्या चाहिए', 'साझा उम्मीदवार बनने के लिए क्या चाहिए', 'candidate bnne ke liye kya chahiye', 'requirements kya hai', 'eligibility kya hai', 'criteria kya hai', 'योग्यता क्या चाहिए', 'eligible hoon kya', 'मैं build candidate?', 'candidate ka eligibility'],
-    answer: 'साझा उम्मीदवार बनने के लिए योग्य व्यक्ति Graduate होना चाहिए, आयु 21 से 35 वर्ष के बीच होनी चाहिए, सामाजिक कार्य और आंदोलन में भाग लेने का अनुभव होना चाहिए तथा अपने दम पर कम से कम 500 वोट लाने की क्षमता होनी चाहिए।'
+    topic: 'shared_member',
+    patterns: ['संस्थापक सदस्य कौन बन सकता है', 'member kaun ban sakta hai', 'सदस्य बनने के लिए क्या चाहिए', 'संस्थापक सदस्य बनने के लिए क्या चाहिए', 'member bnne ke liye kya chahiye', 'requirements kya hai', 'eligibility kya hai', 'criteria kya hai', 'योग्यता क्या चाहिए', 'eligible hoon kya', 'मैं build member?', 'member ka eligibility'],
+    answer: 'संस्थापक सदस्य बनने के लिए मूल व्यक्तिगत और संपर्क जानकारी दी जाती है। आयु, योग्यता या अन्य शर्तों के बारे में आवेदन फॉर्म में दिए गए नियम ही मान्य होंगे।'
   },
   {
     id: 'SHARED_CANDIDATE_AGE',
-    topic: 'shared_candidate',
-    patterns: ['candidate age', 'उम्र कितनी चाहिए', 'age limit', 'minimum age', 'maximum age', 'आयु कितनी है', 'उम्र कितनी होनी चाहिए', '21 साल का हूँ', '35 का हूँ', '36 का हूँ', '20 साल का हूँ', 'age kitni honi chahiye', 'umar kitni honi chahiye', 'मेरी उम्र 25 है', 'meri umar 25 hai', '25 saal hai', '25 year age'],
-    answer: 'साझा उम्मीदवार की आयु 21 से 35 वर्ष होनी चाहिए। 25 वर्ष की आयु इस सीमा में आती है; इसके साथ Graduate होना, सामाजिक कार्य/आंदोलन का अनुभव और कम से कम 500 वोट की क्षमता भी आवश्यक है।'
+    topic: 'shared_member',
+    patterns: ['member age', 'उम्र कितनी चाहिए', 'age limit', 'minimum age', 'maximum age', 'आयु कितनी है', 'उम्र कितनी होनी चाहिए', '21 साल का हूँ', '35 का हूँ', '36 का हूँ', '20 साल का हूँ', 'age kitni honi chahiye', 'umar kitni honi chahiye', 'मेरी उम्र 25 है', 'meri umar 25 hai', '25 saal hai', '25 year age'],
+    answer: 'संस्थापक सदस्य आवेदन से संबंधित आयु संबंधी अंतिम नियम वेबसाइट पर दिए गए आवेदन विवरण और पार्टी की सदस्यता नीति के अनुसार लागू होंगे।'
   },
   {
     id: 'SHARED_CANDIDATE_EDUCATION',
-    topic: 'shared_candidate',
+    topic: 'shared_member',
     patterns: ['graduate hona jaruri hai', 'degree chaiye', 'education required', 'graduate required', 'कितनी पढ़ाई चाहिए', 'qualification kya hai', 'graduate hu', '12th pass chalega', 'degree kya chahiye', 'graduation required'],
     answer: 'हाँ, Graduate होना आवश्यक है।'
   },
   {
     id: 'SHARED_CANDIDATE_EXPERIENCE',
-    topic: 'shared_candidate',
-    patterns: ['social work experience', 'आंदोलन का अनुभव', 'movement experience', 'क्या social work जरूरी है', 'क्या आंदोलन में experience चाहिए', 'socail work jaruri', 'social worker candidate'],
+    topic: 'shared_member',
+    patterns: ['social work experience', 'आंदोलन का अनुभव', 'movement experience', 'क्या social work जरूरी है', 'क्या आंदोलन में experience चाहिए', 'socail work jaruri', 'social worker member'],
     answer: 'हाँ, सामाजिक कार्य और आंदोलन में भाग लेने का अनुभव अपेक्षित है।'
   },
   {
-    id: 'SHARED_CANDIDATE_500_VOTES',
-    topic: 'shared_candidate',
-    patterns: ['500 vote why', '500 वोट क्यों चाहिए', '500 vote ki condition', '500 vote wali condition', '500 vote ka matlab', '500 vote guarantee', '500 vote ke liye kya', '500 vote required', '500 vote kitne ki capability'],
-    answer: 'निर्धारित मानदंड के अनुसार उम्मीदवार में अपने दम पर कम से कम 500 वोट लाने की क्षमता अपेक्षित है।'
-  },
-  {
     id: 'SHARED_CANDIDATE_HOW_TO_APPLY',
-    topic: 'shared_candidate',
-    patterns: ['उम्मीदवार कैसे बनूं', 'मैं candidate कैसे बनूं', 'shared candidate kaise bane', 'candidate kaise banu', 'mujhe candidate banna hai', 'candidate banne ke liye kya karna padega', 'candidate banne ka process', 'candidate bnne ki process kya hai', 'उम्मीदवार बनना है', 'मैं कैसे बन सकता हूँ', 'apply kaise karu', 'how can i become a candidate', 'मैं सकारात्मक रूप से कैसे apply कर सकता हूँ', 'mujhe candidate banna h', 'candidate bnne ke liye kya chahiye', 'candidate banne ke liye kya chahiye', 'candidate banna hai', 'candidate bnna hai', 'candidate bnne ke liye kya chahiye', 'candidate bnne ke liye kya chahiye?', 'candidate banne ke liye kya chahiye?', 'मैं साझा उम्मीदवार कैसे बन सकता हूँ', 'sajha ummidwar kaise bane', 'candidate bana hai', 'graduate hu apply kar sakta hu', 'graduate hoon apply kar sakta hoon'],
-    answer: 'साझा उम्मीदवार बनने के लिए आपको निर्धारित योग्यताएं पूरी करनी होंगी। उम्मीदवार Graduate होना चाहिए, आयु 21 से 35 वर्ष के बीच होनी चाहिए, सामाजिक कार्य और आंदोलन में भाग लेने का अनुभव होना चाहिए तथा अपने दम पर कम से कम 500 वोट लाने की क्षमता होनी चाहिए। इसके बाद वेबसाइट पर उपलब्ध साझा उम्मीदवार का फॉर्म भरकर अपनी फोटो और हस्ताक्षर के साथ अपलोड करना होगा। अंतिम चयन एक चयन समिति द्वारा किया जाएगा।'
+    topic: 'shared_member',
+    patterns: ['सदस्य कैसे बनूं', 'मैं member कैसे बनूं', 'shared member kaise bane', 'member kaise banu', 'mujhe member banna hai', 'member banne ke liye kya karna padega', 'member banne ka process', 'member bnne ki process kya hai', 'सदस्य बनना है', 'मैं कैसे बन सकता हूँ', 'apply kaise karu', 'how can i become a member', 'मैं सकारात्मक रूप से कैसे apply कर सकता हूँ', 'mujhe member banna h', 'member bnne ke liye kya chahiye', 'member banne ke liye kya chahiye', 'member banna hai', 'member bnna hai', 'member bnne ke liye kya chahiye', 'member bnne ke liye kya chahiye?', 'member banne ke liye kya chahiye?', 'मैं संस्थापक सदस्य कैसे बन सकता हूँ', 'sajha ummidwar kaise bane', 'member bana hai', 'graduate hu apply kar sakta hu', 'graduate hoon apply kar sakta hoon'],
+    answer: 'संस्थापक सदस्य बनने के लिए वेबसाइट पर उपलब्ध आवेदन फॉर्म भरें। फॉर्म में व्यक्तिगत जानकारी, फोटो और हस्ताक्षर जोड़ें। आवेदन की समीक्षा नवयुग विकास पार्टी की सदस्यता प्रक्रिया द्वारा की जाएगी।'
   },
   {
     id: 'SHARED_CANDIDATE_FORM',
-    topic: 'shared_candidate',
-    patterns: ['form kaha milega', 'where is the application form', 'form kaise bhare', 'फॉर्म कैसे भरें', 'candidate form kaha hai', 'साझा उम्मीदवार का form', 'application kaha hai', 'apply kaha karna hai', 'form submit kaise karen', 'photo lagani hai', 'signature karna hai', 'फॉर्म भरने के बाद क्या होगा', 'form bhar diya to kya', 'form kaise bharna hai', 'फॉर्म कैसे भरना है', 'forms kaha milega', 'application form kaha milega'],
-    answer: 'वेबसाइट पर उपलब्ध साझा उम्मीदवार फॉर्म भरें। फॉर्म में मांगी गई जानकारी भरें, फोटो लगाएं, हस्ताक्षर करें और submit करें। फॉर्म भरने के बाद आवेदन चयन समिति के पास जाएगा और समिति आपका चयन करेगी।'
+    topic: 'shared_member',
+    patterns: ['form kaha milega', 'where is the application form', 'form kaise bhare', 'फॉर्म कैसे भरें', 'member form kaha hai', 'संस्थापक सदस्य का form', 'application kaha hai', 'apply kaha karna hai', 'form submit kaise karen', 'photo lagani hai', 'signature karna hai', 'फॉर्म भरने के बाद क्या होगा', 'form bhar diya to kya', 'form kaise bharna hai', 'फॉर्म कैसे भरना है', 'forms kaha milega', 'application form kaha milega'],
+    answer: 'वेबसाइट पर उपलब्ध संस्थापक सदस्य फॉर्म भरें। फॉर्म में मांगी गई जानकारी भरें, फोटो लगाएं, हस्ताक्षर करें और submit करें। फॉर्म भरने के बाद आवेदन चयन समिति के पास जाएगा और समिति आपका चयन करेगी।'
   },
   {
     id: 'SHARED_CANDIDATE_SELECTION',
-    topic: 'shared_candidate',
-    patterns: ['selection kaun karega', 'candidate ka selection kaun karega', 'form bharne se candidate ban jaoge', 'form bharne se ho jayega', 'what happens after form', 'selection committee', 'final selection', 'committee check krega', 'candidate application kaun dekhega'],
+    topic: 'shared_member',
+    patterns: ['selection kaun karega', 'member ka selection kaun karega', 'form bharne se member ban jaoge', 'form bharne se ho jayega', 'what happens after form', 'selection committee', 'final selection', 'committee check krega', 'member application kaun dekhega'],
     answer: 'नहीं। फॉर्म भरना आवेदन प्रक्रिया का हिस्सा है। अंतिम चयन चयन समिति द्वारा किया जाएगा।'
   },
   {
     id: 'SHARED_CANDIDATE_SUPPORT',
-    topic: 'shared_candidate',
-    patterns: ['candidate ko kya support milega', 'campaign kaun karega', 'social media promotion', 'workers aaenge', 'leaders campaign karenge', 'दूसरे candidate support करेंगे', 'manifesto kaun banega', 'local manifesto milega', 'support kya milega', 'candidate ko kya fayda', 'मोर्चा क्या support देगा', 'campaign support kaise milega', 'social media par promotion'],
-    answer: 'साझा मोर्चा सोशल मीडिया प्रचार, प्रचार अभियान में नेताओं और कार्यकर्ताओं की भागीदारी, समर्थकों से वोट की अपील और लोकल मैनिफेस्टो तैयार करने जैसी सहायता करेगा।'
+    topic: 'shared_member',
+    patterns: ['member ko kya support milega', 'campaign kaun karega', 'social media promotion', 'workers aaenge', 'leaders campaign karenge', 'दूसरे member support करेंगे', 'manifesto kaun banega', 'local manifesto milega', 'support kya milega', 'member ko kya fayda', 'मोर्चा क्या support देगा', 'campaign support kaise milega', 'social media par promotion'],
+    answer: 'नवयुग विकास पार्टी सोशल मीडिया प्रचार, प्रचार अभियान में नेताओं और कार्यकर्ताओं की भागीदारी, समर्थकों से वोट की अपील और लोकल मैनिफेस्टो तैयार करने जैसी सहायता करेगा।'
   },
   {
     id: 'SHARED_CANDIDATE_ELECTION_SYMBOL',
-    topic: 'shared_candidate',
+    topic: 'shared_member',
     patterns: ['चुनाव चिन्ह कौन देगा', 'symbol kaun dega', 'election symbol', 'symbol milga', 'मोर्चा symbol देगा', 'party ticket milega', 'political party ticket', 'independent election'],
-    answer: 'चुनाव आयोग चुनाव प्रक्रिया के अनुसार चुनाव चिन्ह आवंटित करेगा। दिए गए मॉडल के अनुसार साझा उम्मीदवार निर्दलीय उम्मीदवार के रूप में चुनाव लड़ेगा।'
+    answer: 'संस्थापक सदस्य पार्टी संगठन और पार्टी की सदस्यता प्रक्रिया से जुड़ता है। चुनाव संबंधी अलग प्रक्रिया और नियम केवल निर्धारित होने पर लागू होंगे।'
   },
   {
     id: 'SKEPTICAL_UNVERIFIED',
@@ -332,16 +326,16 @@ const canonicalIntents = [
     id: 'UNKNOWN_QUERY',
     topic: 'general',
     patterns: [],
-    answer: 'आप साझा मोर्चा, साझा उम्मीदवार, DOST Plus, DNT, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या फॉर्म में से किस बारे में जानना चाहते हैं?'
+    answer: 'आप नवयुग विकास पार्टी, संस्थापक सदस्य, DOST Plus, DNT, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या फॉर्म में से किस बारे में जानना चाहते हैं?'
   }
 ];
 
 const topicMap = {
   GREETING: 'greeting',
-  SAJHA_MORCHA_GENERAL: 'sajha_morcha',
-  SAJHA_MORCHA_PURPOSE: 'sajha_morcha',
-  SAJHA_MORCHA_FOUNDERS: 'sajha_morcha',
-  SAJHA_MORCHA_PARTY_OR_PLATFORM: 'sajha_morcha',
+  NAVYUG_VIKAS_PARTY_GENERAL: 'navyug_vikas_party',
+  NAVYUG_VIKAS_PARTY_PURPOSE: 'navyug_vikas_party',
+  NAVYUG_VIKAS_PARTY_FOUNDERS: 'navyug_vikas_party',
+  NAVYUG_VIKAS_PARTY_PARTY_OR_PLATFORM: 'navyug_vikas_party',
   DOST_PLUS_GENERAL: 'dost_plus',
   DOST_PLUS_MEMBERS: 'dost_plus',
   DNT_GENERAL: 'dnt_sangharsh_samiti',
@@ -352,17 +346,17 @@ const topicMap = {
   LAL_JI_RAIKA_CURRENT: 'lal_ji_raika',
   VILLAGE_MANIFESTO: 'panchayat_manifesto',
   CITIZEN_FIRST: 'citizen_first',
-  SHARED_CANDIDATE_GENERAL: 'shared_candidate',
-  SHARED_CANDIDATE_ELIGIBILITY: 'shared_candidate',
-  SHARED_CANDIDATE_AGE: 'shared_candidate',
-  SHARED_CANDIDATE_EDUCATION: 'shared_candidate',
-  SHARED_CANDIDATE_EXPERIENCE: 'shared_candidate',
-  SHARED_CANDIDATE_500_VOTES: 'shared_candidate',
-  SHARED_CANDIDATE_HOW_TO_APPLY: 'shared_candidate',
-  SHARED_CANDIDATE_FORM: 'shared_candidate',
-  SHARED_CANDIDATE_SELECTION: 'shared_candidate',
-  SHARED_CANDIDATE_SUPPORT: 'shared_candidate',
-  SHARED_CANDIDATE_ELECTION_SYMBOL: 'shared_candidate',
+  SHARED_CANDIDATE_GENERAL: 'shared_member',
+  SHARED_CANDIDATE_ELIGIBILITY: 'shared_member',
+  SHARED_CANDIDATE_AGE: 'shared_member',
+  SHARED_CANDIDATE_EDUCATION: 'shared_member',
+  SHARED_CANDIDATE_EXPERIENCE: 'shared_member',
+  SHARED_CANDIDATE_500_VOTES: 'shared_member',
+  SHARED_CANDIDATE_HOW_TO_APPLY: 'shared_member',
+  SHARED_CANDIDATE_FORM: 'shared_member',
+  SHARED_CANDIDATE_SELECTION: 'shared_member',
+  SHARED_CANDIDATE_SUPPORT: 'shared_member',
+  SHARED_CANDIDATE_ELECTION_SYMBOL: 'shared_member',
   SKEPTICAL_UNVERIFIED: 'general'
 };
 
@@ -398,8 +392,8 @@ function inferTopicFromHistory(question) {
   const recent = state.history.slice(-10).map(entry => normalizeText(entry)).join(' ');
   const combined = [q, recent].join(' ');
 
-  if (hasAnyPattern(combined, ['साझा मोर्चा', 'sajha morcha', 'morcha'])) return 'sajha_morcha';
-  if (hasAnyPattern(combined, ['साझा उम्मीदवार', 'candidate', 'ummidwar', 'upmidwar', 'shared candidate', 'apply', 'form'])) return 'shared_candidate';
+  if (hasAnyPattern(combined, ['नवयुग विकास पार्टी', 'navyug vikas party', 'navyug'])) return 'navyug_vikas_party';
+  if (hasAnyPattern(combined, ['संस्थापक सदस्य', 'member', 'ummidwar', 'upmidwar', 'shared member', 'apply', 'form'])) return 'shared_member';
   if (hasAnyPattern(combined, ['dost plus', 'dost'])) return 'dost_plus';
   if (hasAnyPattern(combined, ['dnt', 'महापड़ाव', 'संघर्ष समिति'])) return 'dnt_sangharsh_samiti';
   if (hasAnyPattern(combined, ['राष्ट्रीय पशुपालक संघ', 'pashupalak', 'rps'])) return 'national_pashupalak_sangh';
@@ -414,20 +408,19 @@ function getShortContextualAnswer(question) {
   const activeTopic = state.lastTopic || inferTopicFromHistory(question);
   if (!activeTopic) return null;
 
-  if (activeTopic === 'shared_candidate') {
-    if (hasAnyPattern(q, ['उम्र', 'age', 'umar', 'umr'])) return 'साझा उम्मीदवार की आयु 21 से 35 वर्ष होनी चाहिए।';
-    if (hasAnyPattern(q, ['योग्यता', 'qualification', 'degree', 'graduate', 'eligibility'])) return 'साझा उम्मीदवार बनने के लिए Graduate होना, आयु 21–35 वर्ष, सामाजिक कार्य/आंदोलन का अनुभव और कम से कम 500 वोट की क्षमता अपेक्षित है।';
-    if (hasAnyPattern(q, ['फॉर्म', 'form', 'application', 'आवेदन'])) return 'वेबसाइट पर उपलब्ध साझा उम्मीदवार फॉर्म भरें, फोटो और हस्ताक्षर के साथ submit करें।';
-    if (hasAnyPattern(q, ['कैसे', 'kaise', 'kese', 'how', 'process'])) return 'साझा उम्मीदवार बनने के लिए योग्यताएं पूरी करें, फॉर्म भरें, फोटो और हस्ताक्षर लगाएं, फिर चयन समिति द्वारा आवेदन का चयन होगा।';
-    if (hasAnyPattern(q, ['500', 'vote', 'vot'])) return 'निर्धारित मानदंड के अनुसार उम्मीदवार में अपने दम पर कम से कम 500 वोट लाने की क्षमता अपेक्षित है।';
-    if (hasAnyPattern(q, ['कौन', 'kaun', 'who'])) return 'साझा उम्मीदवार वह उम्मीदवार है जिसे साझा मोर्चा के बैनर तले निर्दलीय उम्मीदवार के रूप में चुनाव लड़ाया जाएगा।';
+  if (activeTopic === 'shared_member') {
+    if (hasAnyPattern(q, ['उम्र', 'age', 'umar', 'umr'])) return 'आयु संबंधी अंतिम नियम नवयुग विकास पार्टी की सदस्यता नीति के अनुसार लागू होंगे।';
+    if (hasAnyPattern(q, ['योग्यता', 'qualification', 'degree', 'graduate', 'eligibility'])) return 'संस्थापक सदस्य बनने के लिए वेबसाइट पर उपलब्ध आवेदन फॉर्म भरें। पात्रता और सदस्यता से संबंधित अंतिम नियम पार्टी की नीति के अनुसार निर्धारित होंगे।';
+    if (hasAnyPattern(q, ['फॉर्म', 'form', 'application', 'आवेदन'])) return 'वेबसाइट पर उपलब्ध संस्थापक सदस्य फॉर्म भरें, फोटो और हस्ताक्षर के साथ submit करें।';
+    if (hasAnyPattern(q, ['कैसे', 'kaise', 'kese', 'how', 'process'])) return 'संस्थापक सदस्य बनने के लिए योग्यताएं पूरी करें, फॉर्म भरें, फोटो और हस्ताक्षर लगाएं, फिर चयन समिति द्वारा आवेदन का चयन होगा।';
+    if (hasAnyPattern(q, ['कौन', 'kaun', 'who'])) return 'संस्थापक सदस्य नवयुग विकास पार्टी के प्रारंभिक संगठन और जनहित के कार्यक्रमों से जुड़ने वाला सक्रिय सदस्य होता है।';
   }
 
-  if (activeTopic === 'sajha_morcha') {
-    if (hasAnyPattern(q, ['उद्देश्य', 'objective', 'mukshya uddeshya', 'purpose', 'मकसद'])) return 'साझा मोर्चा का उद्देश्य युवाओं को संगठित करना, उन्हें चुनाव लड़ने में सहायता करना और साझा प्रयासों से सिस्टम में बदलाव लाना है।';
-    if (hasAnyPattern(q, ['किसने', 'kisne', 'who'])) return 'दिए गए विवरण के अनुसार राष्ट्रीय पशुपालक संघ और DNT संघर्ष समिति द्वारा साझा मोर्चा का गठन किया गया।';
-    if (hasAnyPattern(q, ['पार्टी', 'party'])) return 'नहीं। साझा मोर्चा एक राजनीतिक प्लेटफार्म है, राजनीतिक पार्टी नहीं है।';
-    if (hasAnyPattern(q, ['क्या है', 'kya h', 'kya hai'])) return 'साझा मोर्चा एक राजनीतिक प्लेटफार्म है, राजनीतिक पार्टी नहीं है।';
+  if (activeTopic === 'navyug_vikas_party') {
+    if (hasAnyPattern(q, ['उद्देश्य', 'objective', 'mukshya uddeshya', 'purpose', 'मकसद'])) return 'नवयुग विकास पार्टी का उद्देश्य युवाओं को संगठित करना, उन्हें चुनाव लड़ने में सहायता करना और साझा प्रयासों से सिस्टम में बदलाव लाना है।';
+    if (hasAnyPattern(q, ['किसने', 'kisne', 'who'])) return 'दिए गए विवरण के अनुसार राष्ट्रीय पशुपालक संघ और DNT संघर्ष समिति द्वारा नवयुग विकास पार्टी का गठन किया गया।';
+    if (hasAnyPattern(q, ['पार्टी', 'party'])) return 'हाँ। नवयुग विकास पार्टी एक राजनीतिक पार्टी है।';
+    if (hasAnyPattern(q, ['क्या है', 'kya h', 'kya hai'])) return 'नवयुग विकास पार्टी एक राजनीतिक पार्टी है।';
   }
 
   if (activeTopic === 'dost_plus') {
@@ -484,19 +477,19 @@ function getBotAnswer(question) {
 
   if (isGreeting(q)) {
     state.lastTopic = 'greeting';
-    return 'नमस्ते 🙏\nमैं साझा मोर्चा के बारे में जानकारी देने के लिए यहाँ हूँ।\nआप साझा मोर्चा, DOST Plus, DNT, साझा उम्मीदवार, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या उम्मीदवार फॉर्म से जुड़ा कोई भी सवाल पूछ सकते हैं।';
+    return 'नमस्ते 🙏\nमैं नवयुग विकास पार्टी के बारे में जानकारी देने के लिए यहाँ हूँ।\nआप नवयुग विकास पार्टी, DOST Plus, DNT, संस्थापक सदस्य, लालजी राईका जी, पंचायत/निकाय घोषणा पत्र या सदस्य फॉर्म से जुड़ा कोई भी सवाल पूछ सकते हैं।';
   }
 
   if (hasAnyPattern(q, ['धन्यवाद', 'thanks', 'thank you', 'shukriya'])) {
     return 'आपका स्वागत है! 🙏';
   }
 
-  const candidateSignals = ['candidate', 'shared candidate', 'sajha ummidwar', 'saajha ummidwar', 'ummidwar', 'umidwar', 'apply kar', 'apply', 'form bhar', 'form kaise', 'graduate hu', 'graduate hoon', '500 vote', '500 vote wali condition', '500 vote wali baat', 'candidate bnne', 'candidate banna', 'candidate banne', 'candidate banu', 'mujhe candidate'];
+  const memberSignals = ['member', 'founding member', 'संस्थापक सदस्य', 'shared member', 'sajha ummidwar', 'saajha ummidwar', 'ummidwar', 'umidwar', 'apply kar', 'apply', 'form bhar', 'form kaise', 'member bnne', 'member banna', 'member banne', 'member banu', 'mujhe member'];
   const currentTopic = state.lastTopic || inferTopicFromHistory(raw);
 
-  if (hasAnyPattern(q, candidateSignals) || (currentTopic === 'shared_candidate' && (hasAnyPattern(q, ['उम्र', 'age', 'umar', 'form', 'कैसे', 'kaise', 'apply', 'graduate', '500', 'vote'])))) {
-    state.lastTopic = 'shared_candidate';
-    const direct = getShortContextualAnswer(raw) || 'साझा उम्मीदवार बनने के लिए आपको निर्धारित योग्यताएं पूरी करनी होंगी। उम्मीदवार Graduate होना चाहिए, आयु 21 से 35 वर्ष के बीच होनी चाहिए, सामाजिक कार्य और आंदोलन में भाग लेने का अनुभव होना चाहिए तथा अपने दम पर कम से कम 500 वोट लाने की क्षमता होनी चाहिए। इसके बाद वेबसाइट पर उपलब्ध साझा उम्मीदवार का फॉर्म भरकर अपनी फोटो और हस्ताक्षर के साथ अपलोड करना होगा। अंतिम चयन एक चयन समिति द्वारा किया जाएगा।';
+  if (hasAnyPattern(q, memberSignals) || (currentTopic === 'shared_member' && (hasAnyPattern(q, ['उम्र', 'age', 'umar', 'form', 'कैसे', 'kaise', 'apply', 'graduate', '500', 'vote'])))) {
+    state.lastTopic = 'shared_member';
+    const direct = getShortContextualAnswer(raw) || 'संस्थापक सदस्य बनने के लिए वेबसाइट पर उपलब्ध आवेदन फॉर्म भरें और फोटो तथा हस्ताक्षर अपलोड करें।';
     return direct;
   }
 
@@ -514,7 +507,7 @@ function getBotAnswer(question) {
     }
   }
 
-  return 'मैं साझा मोर्चा, साझा उम्मीदवार, DOST Plus, DNT, लालजी राईका जी और संबंधित चुनावी/सामाजिक विषयों की जानकारी दे सकता हूँ। आप अपना सवाल पूछ सकते हैं।';
+  return 'मैं नवयुग विकास पार्टी, संस्थापक सदस्य, DOST Plus, DNT, लालजी राईका जी और संबंधित चुनावी/सामाजिक विषयों की जानकारी दे सकता हूँ। आप अपना सवाल पूछ सकते हैं।';
 }
 
 function askQuestion(question) {
@@ -1151,7 +1144,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 /* =====================================================
-   SAJHA MORCHA UNIQUE YOUTUBE SYSTEM
+   NAVYUG VIKAS PARTY UNIQUE YOUTUBE SYSTEM
    Prefix: smv-
 ===================================================== */
 
@@ -1394,7 +1387,7 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 
 /* =====================================================
-   SAJHA MORCHA
+   NAVYUG VIKAS PARTY
    VIDEO SECTION 02
 ===================================================== */
 
@@ -1474,7 +1467,7 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 
 /* =====================================================
-   SAJHA MORCHA
+   NAVYUG VIKAS PARTY
    VIDEO SECTION 03
 ===================================================== */
 

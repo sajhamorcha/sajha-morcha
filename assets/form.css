@@ -233,7 +233,7 @@ button,a{
    FORM CONTENT
 ========================================================= */
 
-#candidateForm{
+#memberForm{
     padding:38px;
 }
 
@@ -484,7 +484,7 @@ button,a{
    SUBMIT AREA
 ========================================================= */
 
-#candidateForm > .actions{
+#memberForm > .actions{
     width:100%;
     margin:32px 0 0;
     padding-top:25px;
@@ -493,7 +493,7 @@ button,a{
     border-top:1px solid var(--line);
 }
 
-#candidateForm > .actions .btn-primary{
+#memberForm > .actions .btn-primary{
     min-width:250px;
     min-height:54px;
     font-size:15px;
@@ -580,7 +580,7 @@ button,a{
         height:145px;
     }
 
-    #candidateForm{
+    #memberForm{
         padding:25px 18px 35px;
     }
 
@@ -624,11 +624,11 @@ button,a{
         margin:auto;
     }
 
-    #candidateForm > .actions{
+    #memberForm > .actions{
         padding-top:20px;
     }
 
-    #candidateForm > .actions .btn-primary{
+    #memberForm > .actions .btn-primary{
         width:100%;
         min-width:0;
     }
@@ -649,7 +649,7 @@ button,a{
         font-size:25px;
     }
 
-    .candidate-info{
+    .member-info{
         padding:0;
     }
 
@@ -697,7 +697,7 @@ button,a{
         box-shadow:none;
     }
 
-    #candidateForm{
+    #memberForm{
         padding:8mm;
     }
 
@@ -752,7 +752,7 @@ button,a{
         height:25mm;
     }
 
-    #candidateForm > .actions{
+    #memberForm > .actions{
         display:none;
     }
 }

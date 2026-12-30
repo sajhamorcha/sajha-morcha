@@ -6,11 +6,11 @@
 
     <meta
         name="description"
-        content="साझा मोर्चा — साझा उम्मीदवार डेमो फॉर्म">
+        content="नवयुग विकास पार्टी — संस्थापक सदस्य आवेदन फॉर्म">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>
-        साझा उम्मीदवार | आवेदन फॉर्म |
+        संस्थापक सदस्य | आवेदन फॉर्म |
     </title>
       <link rel="icon"
           type="image/png"
@@ -38,24 +38,9 @@
 <main class="page">
 
 <form
-    id="candidateForm"
-    action="https://formsubmit.co/morchasajha@gmail.com"
-    method="POST"
-    enctype="multipart/form-data">
-    <!-- FormSubmit settings -->
-    <input type="hidden" name="_subject" value="नया साझा मोर्चा आवेदन">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" id="candidateId" name="candidate_id">
-
-    <!-- FormSubmit requires an absolute HTTPS redirect URL.
-         JavaScript below sets this automatically from the live website URL. -->
-   <input
-    type="hidden"
-    name="_next"
-    id="formSubmitNext"
-    value="https://sajhamorcha.in/thankyou.html">
-    
+    id="memberForm">
+    <!-- Firebase Data Connect submission -->
+    <input type="hidden" id="memberId" name="member_id">
 
     <!-- Honeypot spam protection -->
     <input type="text"
@@ -66,14 +51,14 @@
 
 <header class="form-header">
 
-    <img src="./pictures/logo.jpeg" alt="साझा मोर्चा लोगो" class="logo">
+    <img src="./pictures/navyug-vikas-party-logo.svg" alt="नवयुग विकास पार्टी लोगो" class="logo">
 
-    <h1 class="form-title">साझा उम्मीदवार आवेदन फॉर्म</h1>
+    <h1 class="form-title">नवयुग विकास पार्टी संस्थापक सदस्य आवेदन फॉर्म</h1>
     <p class="form-subtitle"> <b> Note: आवेदक का फोटो और हस्ताक्षर अपलोड करना अनिवार्य है। </b> </p>
 
     <label class="photo-upload" for="photo">
         <span id="photoText">पासपोर्ट साइज<br>फोटो<br><small>फोटो चुनें</small></span>
-        <img id="photoPreview" alt="उम्मीदवार की फोटो">
+        <img id="photoPreview" alt="सदस्य की फोटो">
     </label>
 
     <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
@@ -140,23 +125,10 @@
         readonly>
 </div>
 
-<!-- संदर्भ -->
-<div class="form-row">
-    <label class="form-label" for="reference">
-        6. उम्मीदवार किसके संदर्भ से आया है :
-    </label>
-
-    <input
-        class="line-input"
-        id="reference"
-        name="reference_from"
-        type="text">
-</div>
-
 <!-- 4 -->
 <div class="form-row">
     <label class="form-label" for="mobile">
-        7. मोबाइल नं. (Mobile Number) <span class="required">*</span> :
+        6. मोबाइल नं. (Mobile Number) <span class="required">*</span> :
     </label>
     <input class="line-input" id="mobile" name="mobile" type="tel"
            inputmode="numeric" maxlength="10" pattern="[0-9]{10}"
@@ -166,14 +138,14 @@
 <!-- 6 -->
 <div class="grid-4">
     <div class="field-inline">
-        <label class="form-label" for="state">8. राज्य (State) :</label>
+        <label class="form-label" for="state">7. राज्य (State) :</label>
         <select class="line-input" id="state" name="state" required>
             <option value="">राज्य चुनें</option>
         </select>
     </div>
 
     <div class="field-inline">
-        <label class="form-label" for="district">9. जिला (District) :</label>
+        <label class="form-label" for="district">8. जिला (District) :</label>
         <select
             class="line-input"
             id="district"
@@ -185,12 +157,12 @@
     </div>
 
     <div class="field-inline">
-        <label class="form-label" for="lokSabha">10. लोकसभा (Lok Sabha) :</label>
+        <label class="form-label" for="lokSabha">9. लोकसभा (Lok Sabha) :</label>
         <input class="line-input" id="lokSabha" name="lokSabha">
     </div>
 
     <div class="field-inline">
-        <label class="form-label" for="assembly">11. (विधानसभा) Assembly :</label>
+        <label class="form-label" for="assembly">10. (विधानसभा) Assembly :</label>
         <input class="line-input" id="assembly" name="assembly">
     </div>
 </div>
@@ -198,7 +170,7 @@
 <!-- 7 -->
 <div class="form-row full-row">
     <label class="form-label" for="address">
-        12. पता (Address) <span class="required">*</span> :
+        11. पता (Address) <span class="required">*</span> :
     </label>
     <textarea class="textarea-line" id="address" name="address" required></textarea>
 </div>
@@ -206,7 +178,7 @@
 <!-- 8 -->
 <div class="form-row">
     <label class="form-label" for="community">
-        13. समाज/जाति (Community/Caste) :
+        12. समाज/जाति (Community/Caste) :
     </label>
     <input class="line-input" id="community" name="community">
 </div>
@@ -214,14 +186,14 @@
 <!-- 9 -->
 <div class="form-row">
     <label class="form-label" for="occupation">
-        14. व्यवसाय (Occupation) :
+        13. व्यवसाय (Occupation) :
     </label>
     <input class="line-input" id="occupation" name="occupation">
 </div>
 
 <!-- 15 -->
 <div class="form-row class-row">
-    <span class="form-label">15. वर्ग (Class) :</span>
+    <span class="form-label">14. वर्ग (Class) :</span>
 
     <div class="class-options">
         <label class="class-option">
@@ -254,7 +226,7 @@
 <!-- 11 -->
 <div class="form-row">
     <label class="form-label" for="wardNumber">
-        16. वार्ड नंबर :
+        15. वार्ड नंबर :
     </label>
     <input class="line-input" id="wardNumber" name="wardNumber">
 </div>
@@ -262,7 +234,7 @@
 <!-- 11 -->
 <div class="form-row">
     <label class="form-label" for="localBody">
-        17. पंचायत/ नगर निकाय का नाम :
+        16. पंचायत/ नगर निकाय का नाम :
     </label>
     <input class="line-input" id="localBody" name="localBody">
 </div>
@@ -271,7 +243,7 @@
 <!-- 11 -->
 <div class="form-row">
     <label class="form-label" for="education">
-        18. शैक्षणिक योग्यता (Education Qualification) :
+        17. शैक्षणिक योग्यता (Education Qualification) :
     </label>
     <input class="line-input" id="education" name="education">
 </div>
@@ -279,7 +251,7 @@
 <!-- आधार संख्या -->
 <div class="form-row">
     <label class="form-label" for="aadhaar">
-        19. आधार संख्या(Aadhar Number) :
+        18. आधार संख्या(Aadhar Number) :
     </label>
 
     <input
@@ -296,7 +268,7 @@
 <!-- VOTER ID -->
 <div class="form-row">
     <label class="form-label" for="voterId">
-        20. वोटर आईडी नंबर (Voter ID Number) :
+        19. वोटर आईडी नंबर (Voter ID Number) :
     </label>
 
     <input
@@ -312,7 +284,7 @@
 <!-- 13 -->
 <div class="form-row">
     <label class="form-label" for="political">
-        21. पूर्व राजनीतिक संबद्धता (यदि कोई हो) :
+        20. पूर्व राजनीतिक संबद्धता (यदि कोई हो) :
     </label>
     <input class="line-input" id="political" name="political">
 </div>
@@ -320,33 +292,15 @@
 <!-- 14 -->
 <div class="form-row full-row">
     <label class="form-label" for="socialWork">
-        22. सामाजिक कार्य / विभिन्न आंदोलनों में सहभागिता का विवरण :
+        21. सामाजिक कार्य / विभिन्न आंदोलनों में सहभागिता का विवरण :
     </label>
     <textarea class="textarea-line" id="socialWork" name="socialWork"></textarea>
 </div>
 
-<!-- 15 -->
-<div class="form-row full-row">
-    <label class="form-label" for="criminal">
-        23. आपराधिक रिकॉर्ड और मुकदमों का ब्यौरा :
-    </label>
-    <textarea class="textarea-line" id="criminal" name="criminal"></textarea>
-</div>
-
-<!-- 16 -->
-<div class="form-row full-row">
-    <label class="form-label" for="electionDetails">
-        24. यदि आप पंचायत या निकाय चुनाव लड़ना चाहते हैं तो उसकी डिटेल लिखें <br>
-        (पंचायत का नाम, वोटों की संख्या, कौन कौन से समाज है आदि) :
-    </label>
-    <textarea class="textarea-line" id="electionDetails" name="electionDetails"></textarea>
-</div>
-
-
 <div class="note">
     <strong>Note :</strong>
     मैं घोषणा करता/करती हूँ कि मेरे द्वारा दी गई सभी जानकारी सत्य एवं सही हैं।
-    मैं वर्तमान में किसी अन्य राजनीतिक दल का सदस्य नहीं हूँ तथा साझा मोर्चा के
+    मैं वर्तमान में किसी अन्य राजनीतिक दल का सदस्य नहीं हूँ तथा नवयुग विकास पार्टी के
     संविधान, नियमों एवं अनुशासन का पूर्ण निष्ठा एवं ईमानदारी से पालन करूँगा/करूँगी।
 </div>
 
@@ -367,7 +321,7 @@
     <div class="signature">
         <label class="signature-upload" for="signature">
             <span id="signatureText">हस्ताक्षर अपलोड करें<br><small>Gallery / Files से चुनें</small></span>
-            <img id="signaturePreview" alt="उम्मीदवार के हस्ताक्षर का पूर्वावलोकन">
+            <img id="signaturePreview" alt="सदस्य के हस्ताक्षर का पूर्वावलोकन">
         </label>
 
         <input
@@ -378,7 +332,7 @@
             required>
 
         <div class="signature-caption">
-            उम्मीदवार के हस्ताक्षर <span class="required">*</span>
+            सदस्य के हस्ताक्षर <span class="required">*</span>
         </div>
     </div>
 
@@ -398,12 +352,11 @@
 
 </main>
 
-
-
+<script src="./assets/member-form-bundle.js"></script>
 <script>
-const form = document.getElementById("candidateForm");
+const form = document.getElementById("memberForm");
 
-function generateCandidateId() {
+function generateMemberId() {
     const year = new Date().getFullYear();
 
     const randomPart = Math.random()
@@ -414,9 +367,9 @@ function generateCandidateId() {
     return `SU-${year}-${randomPart}`;
 }
 
-const candidateId = generateCandidateId();
-localStorage.setItem("candidateId", candidateId);
-document.getElementById("candidateId").value = candidateId;
+const memberId = generateMemberId();
+localStorage.setItem("memberId", memberId);
+document.getElementById("memberId").value = memberId;
 
 const photoInput = document.getElementById("photo");
 const photoPreview = document.getElementById("photoPreview");
@@ -1494,7 +1447,7 @@ signatureInput.addEventListener("change", function() {
     reader.readAsDataURL(file);
 });
 
-form.addEventListener("submit", function(event) {
+form.addEventListener("submit", async function(event) {
 
     event.preventDefault();
 
@@ -1502,7 +1455,7 @@ form.addEventListener("submit", function(event) {
         form.querySelector('button[type="submit"]');
 
     if (!photoInput.files.length) {
-        alert("कृपया उम्मीदवार का फोटो अपलोड करें।");
+        alert("कृपया सदस्य का फोटो अपलोड करें।");
         photoInput.closest(".photo-upload").scrollIntoView({
             behavior: "smooth",
             block: "center"
@@ -1511,7 +1464,7 @@ form.addEventListener("submit", function(event) {
     }
 
     if (!signatureInput.files.length) {
-        alert("कृपया उम्मीदवार के हस्ताक्षर की image अपलोड करें।");
+        alert("कृपया सदस्य के हस्ताक्षर की image अपलोड करें।");
         signatureInput.closest(".signature-upload").scrollIntoView({
             behavior: "smooth",
             block: "center"
@@ -1524,12 +1477,6 @@ form.addEventListener("submit", function(event) {
         return;
     }
 
-    const thankYouUrl =
-        new URL("thankyou.html", window.location.href).href;
-
-    document.getElementById("formSubmitNext").value =
-        thankYouUrl;
-
     if (submitButton) {
         submitButton.disabled = true;
         submitButton.textContent =
@@ -1538,7 +1485,64 @@ form.addEventListener("submit", function(event) {
         submitButton.style.cursor = "wait";
     }
 
-    HTMLFormElement.prototype.submit.call(form);
+    const readFileAsDataUrl = file => new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = () => reject(reader.error);
+        reader.readAsDataURL(file);
+    });
+
+    try {
+        const [photoDataUrl, signatureDataUrl] = await Promise.all([
+            readFileAsDataUrl(photoInput.files[0]),
+            readFileAsDataUrl(signatureInput.files[0])
+        ]);
+
+        const formData = new FormData(form);
+        const ageValue = formData.get("age");
+
+        await window.submitMemberApplication({
+            memberId: formData.get("member_id"),
+            fullName: formData.get("fullName"),
+            parentName: formData.get("parentName"),
+            gender: formData.get("gender"),
+            dateOfBirth: formData.get("date_of_birth"),
+            age: ageValue ? Number(ageValue) : null,
+            mobile: formData.get("mobile"),
+            state: formData.get("state"),
+            district: formData.get("district"),
+            lokSabha: formData.get("lokSabha") || null,
+            assembly: formData.get("assembly") || null,
+            address: formData.get("address"),
+            community: formData.get("community") || null,
+            occupation: formData.get("occupation") || null,
+            className: formData.get("class") || null,
+            wardNumber: formData.get("wardNumber") || null,
+            localBody: formData.get("localBody") || null,
+            education: formData.get("education") || null,
+            aadhaar: formData.get("aadhaar") || null,
+            voterId: formData.get("voter_id") || null,
+            politicalAffiliation: formData.get("political") || null,
+            socialWork: formData.get("socialWork") || null,
+            applicationDate: formData.get("application_date") || null,
+            place: formData.get("place") || null,
+            photoDataUrl,
+            signatureDataUrl
+        });
+
+        window.location.href = new URL("thankyou.html", window.location.href).href;
+    } catch (error) {
+        console.error("Member application submission failed:", error);
+        alert("Firebase पर आवेदन भेजते समय समस्या हुई। कृपया पुनः प्रयास करें।");
+
+        if (submitButton) {
+            submitButton.disabled = false;
+            submitButton.textContent =
+                "आवेदन जमा करें  Submit your form";
+            submitButton.style.opacity = "";
+            submitButton.style.cursor = "";
+        }
+    }
 });
 
 </script>

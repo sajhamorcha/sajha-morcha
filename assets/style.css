@@ -873,20 +873,20 @@ h2{
 .join-card p{margin-top:8px;color:var(--muted);font-size:14px}
 
 /* CANDIDATE CTA */
-.candidate-cta{
+.member-cta{
   background:
     radial-gradient(circle at 90% 10%,rgba(229,173,56,.18),transparent 25%),
     linear-gradient(135deg,#741313,#4c0b0b);
   color:#fff;
 }
-.candidate-grid{
+.member-grid{
   display:grid;
   grid-template-columns:1fr auto;
   align-items:center;
   gap:35px;
 }
-.candidate-cta .eyebrow{color:var(--gold-light)}
-.candidate-cta p{margin-top:14px;color:#efdcd0;max-width:760px}
+.member-cta .eyebrow{color:var(--gold-light)}
+.member-cta p{margin-top:14px;color:#efdcd0;max-width:760px}
 
 /* FOOTER */
 footer{
@@ -1072,7 +1072,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
   .about-grid,
   .manifesto-grid,
   .activity-card,
-  .candidate-grid{grid-template-columns:1fr}
+  .member-grid{grid-template-columns:1fr}
   .about-photo img{height:430px}
   .about-seal{right:15px}
   .join-grid{grid-template-columns:1fr}
@@ -1123,7 +1123,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    SHARED CANDIDATE SYSTEM
    ========================================================= */
 
-.candidate-info {
+.member-info {
     position: relative;
     padding: 95px 0;
     background:
@@ -1144,16 +1144,16 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    SECTION HEADING
    --------------------------------------------------------- */
 
-.candidate-info .section-head {
+.member-info .section-head {
     max-width: 800px;
     margin-bottom: 45px;
 }
 
-.candidate-info .section-head h2 {
+.member-info .section-head h2 {
     color: #201714;
 }
 
-.candidate-info .section-head p {
+.member-info .section-head p {
     color: #6f625d;
 }
 
@@ -1162,7 +1162,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    TOP TWO CARDS
    --------------------------------------------------------- */
 
-.candidate-info-grid {
+.member-info-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
@@ -1173,7 +1173,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    CANDIDATE CARD
    --------------------------------------------------------- */
 
-.candidate-info-card {
+.member-info-card {
     position: relative;
 
     display: grid;
@@ -1201,7 +1201,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 /* Top decorative line */
 
-.candidate-info-card::before {
+.member-info-card::before {
     content: "";
 
     position: absolute;
@@ -1222,7 +1222,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 /* Hover */
 
-.candidate-info-card:hover {
+.member-info-card:hover {
     transform: translateY(-7px);
 
     border-color: #dfc8b7;
@@ -1236,7 +1236,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    NUMBER CIRCLE
    --------------------------------------------------------- */
 
-.candidate-info-icon {
+.member-info-icon {
     width: 60px;
     height: 60px;
 
@@ -1267,7 +1267,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    LABEL
    --------------------------------------------------------- */
 
-.candidate-label {
+.member-label {
     display: inline-block;
 
     margin-bottom: 7px;
@@ -1286,7 +1286,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    CARD HEADING
    --------------------------------------------------------- */
 
-.candidate-info-card h3 {
+.member-info-card h3 {
     margin: 0;
 
     color: #241714;
@@ -1302,7 +1302,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    CARD TEXT
    --------------------------------------------------------- */
 
-.candidate-info-card p {
+.member-info-card p {
     margin-top: 11px;
 
     color: #6f625d;
@@ -1316,7 +1316,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    APPLICATION BUTTON
    --------------------------------------------------------- */
 
-.candidate-small-btn {
+.member-small-btn {
     margin-top: 20px;
 
     min-height: 46px;
@@ -1331,7 +1331,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    SUPPORT SECTION
    --------------------------------------------------------- */
 
-.candidate-support {
+.member-support {
     position: relative;
 
     margin-top: 24px;
@@ -1356,7 +1356,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 /* Decorative background */
 
-.candidate-support::after {
+.member-support::after {
     content: "";
 
     position: absolute;
@@ -1384,14 +1384,14 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    SUPPORT HEADING
    --------------------------------------------------------- */
 
-.candidate-support-head {
+.member-support-head {
     position: relative;
     z-index: 1;
 
     max-width: 850px;
 }
 
-.candidate-support-head h3 {
+.member-support-head h3 {
     margin-top: 6px;
 
     color: #241714;
@@ -1402,7 +1402,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     font-weight: 850;
 }
 
-.candidate-support-head p {
+.member-support-head p {
     margin-top: 12px;
 
     color: #6f625d;
@@ -1532,17 +1532,17 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 @media (max-width: 800px) {
 
-    .candidate-info {
+    .member-info {
         padding: 70px 0;
     }
 
 
-    .candidate-info-grid {
+    .member-info-grid {
         grid-template-columns: 1fr;
     }
 
 
-    .candidate-info-card {
+    .member-info-card {
         grid-template-columns: 56px minmax(0, 1fr);
 
         padding: 27px;
@@ -1551,7 +1551,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     }
 
 
-    .candidate-info-icon {
+    .member-info-icon {
         width: 56px;
         height: 56px;
 
@@ -1559,19 +1559,19 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     }
 
 
-    .candidate-info-card h3 {
+    .member-info-card h3 {
         font-size: 20px;
     }
 
 
-    .candidate-support {
+    .member-support {
         padding: 28px;
 
         border-radius: 22px;
     }
 
 
-    .candidate-support-head h3 {
+    .member-support-head h3 {
         font-size: 25px;
     }
 
@@ -1597,17 +1597,17 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 @media (max-width: 520px) {
 
-    .candidate-info {
+    .member-info {
         padding: 58px 0;
     }
 
 
-    .candidate-info .section-head {
+    .member-info .section-head {
         margin-bottom: 30px;
     }
 
 
-    .candidate-info-card {
+    .member-info-card {
         grid-template-columns: 1fr;
 
         gap: 16px;
@@ -1618,7 +1618,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     }
 
 
-    .candidate-info-icon {
+    .member-info-icon {
         width: 50px;
         height: 50px;
 
@@ -1628,23 +1628,23 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     }
 
 
-    .candidate-info-card h3 {
+    .member-info-card h3 {
         font-size: 19px;
     }
 
 
-    .candidate-info-card p {
+    .member-info-card p {
         font-size: 14px;
         line-height: 1.7;
     }
 
 
-    .candidate-small-btn {
+    .member-small-btn {
         width: 100%;
     }
 
 
-    .candidate-support {
+    .member-support {
         margin-top: 18px;
 
         padding: 22px;
@@ -1653,12 +1653,12 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
     }
 
 
-    .candidate-support-head h3 {
+    .member-support-head h3 {
         font-size: 22px;
     }
 
 
-    .candidate-support-head p {
+    .member-support-head p {
         font-size: 14px;
     }
 
@@ -2244,7 +2244,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
    SECOND VIDEO SECTION — HORIZONTAL VIDEO CARDS
 ===================================================== */
 /* =====================================================
-   SAJHA MORCHA - UNIQUE YOUTUBE VIDEO SYSTEM
+   NAVYUG VIKAS PARTY - UNIQUE YOUTUBE VIDEO SYSTEM
    Prefix: smv-
 ===================================================== */
 
@@ -2753,7 +2753,7 @@ footer p{margin-top:10px;color:#bbaaa1;font-size:14px}
 
 }
 /* =====================================================
-   SAJHA MORCHA
+   NAVYUG VIKAS PARTY
    VIDEO SECTION 03
    UNIQUE CSS — smv03-
 ===================================================== */
